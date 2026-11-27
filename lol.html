@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LoL Match Review</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65; max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 5rem;
+    color: #1a1a1a; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e8e8e8; background: #14171a; } a { color: #7fc4bb; } }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .4rem; }
+  .sub { color: #666; margin: 0 0 2.5rem; }
+  @media (prefers-color-scheme: dark) { .sub { color: #9aa5ad; } }
+  h2 { font-size: 1.15rem; margin: 2.2rem 0 .6rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: .35rem; }
+  a { color: #1c6b64; }
+  nav { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid #ddd; font-size: .92rem; }
+  @media (prefers-color-scheme: dark) { nav { border-color: #2b3742; } }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; }
+</style>
+</head>
+<body>
+
+<h1>LoL Match Review</h1>
+<p class="sub">A private stats tool for one player. It is not a public product.</p>
+
+<p>LoL Match Review is a small set of Python scripts that helps the developer look back at his own League of Legends games and get better at them. Nobody else uses it, and it has no users, website or app.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Reads the developer's own match history through the Riot Games API</li>
+  <li>Sums up each game by phase: vision, deaths, gold and experience differences</li>
+  <li>Points out moments worth rewatching in the in-client replay</li>
+  <li>Tracks his own rank over time</li>
+</ul>
+
+<h2>How it is built</h2>
+<p>The scripts run on the developer's own machine, only when he starts them. There is no server and there are no accounts. Data about other players is limited to what shows up in his own matches. Nothing is published or shared.</p>
+
+<h2>Riot API use</h2>
+<p>Read-only. Endpoints: <code>Account-V1</code>, <code>Match-V5</code> with timelines, <code>Summoner-V4</code>, <code>League-V4</code>. A few requests per session, within the rate limits. The API key is stored privately and is never part of this website or any repository.</p>
+
+<p class="sub" style="margin-top:2.5rem;font-size:.85rem">LoL Match Review isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+
+<nav>
+  <a href="./">PAIOS</a>
+</nav>
+
+</body>
+</html>
